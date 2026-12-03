@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-02T11:26:02.710981+00:00",
+  "updated": "2026-12-03T15:22:58.608069+00:00",
   "market": {
     "NVDA": {
       "name": "Nvidia",
-      "price": 156.67,
-      "pe": 16.4,
-      "change_pct": 2.7,
-      "ytd_pct": -16.8
+      "price": 148.17,
+      "pe": 15.9,
+      "change_pct": -2.33,
+      "ytd_pct": -21.2
     },
     "SOXX": {
       "name": "Semiconductor ETF",
-      "price": 144.86,
-      "pe": 30.7,
-      "change_pct": 5.04,
-      "ytd_pct": 38.8
+      "price": 144.7,
+      "pe": 30.6,
+      "change_pct": 2.51,
+      "ytd_pct": 38.6
     },
     "ORCL": {
       "name": "Oracle",
-      "price": 109.23,
-      "pe": 17.3,
-      "change_pct": -1.1,
-      "ytd_pct": -43.4
+      "price": 105.54,
+      "pe": 16.5,
+      "change_pct": -1.54,
+      "ytd_pct": -45.4
     },
     "CRWV": {
       "name": "CoreWeave",
-      "price": 51.03,
+      "price": 53.3,
       "pe": 0.0,
-      "change_pct": 6.4,
-      "ytd_pct": -35.7
+      "change_pct": 2.29,
+      "ytd_pct": -32.8
     }
   },
   "macro": {
-    "treasury_10y": 5.05
+    "treasury_10y": 5.06
   },
   "news": [
     {
@@ -41,22 +41,28 @@
       "date": "Tue, 01 Dec 2026 12:11:49 GMT"
     },
     {
+      "title": "Ed Zitron: The AI Bubble Ends When a Check Bounces\uff5cRiskReversal Media",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zZXFFMDlhRGU1SHFWMXN2N0VvTTdpVnFDTE5zc0NHb3puVEt3UW4xY0pzZWtCVUEweU9seHZNbEEweFE1cUVobGxvTHRJVElDMXFTXzhucHhCMkVRNGNV?oc=5",
+      "source": "finance.biggo.com",
+      "date": "Wed, 02 Dec 2026 18:17:07 GMT"
+    },
+    {
       "title": "Why Anthropic's blockbuster IPO couldn't escape the stock market correction",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90YWJYMjBRbTlBb2JWM2hUektMRU45aWpYTGFweEdwYnpKbnUxZW5ZZmpRZldwOE1DTkNJNW03RmlXRXJ2eHpkam42WVdjSkVKSnhQTXVqZVpnaUFQdWlwQTVWZnRma3dYYUlqajRzdHlVQ1FxRVBIN2YwQ0hBMTTSAYQBQVVfeXFMT3NHN0pIT3ZMVktfX1pJRE5GV1JqUFcyQmhtSnczMjhLY2NNUXYyYUJIT3BtQ0JUeW5oLTBMenpSN0VVcVN1S245OHAxd29FMFdMZjY4ektWMW15Q29vMVhfRkh0TExJdS16OVdrOG1BbHN6cV9vWVpNZEdHa1RfNk5tUVZs?oc=5",
       "source": "CNBC",
       "date": "Fri, 20 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "OpenAI's third-quarter revenue hits $10 billion as Anthropic prepares its IPO",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWdWTmNjbThzYk1KTGNZaFduVF9XNm9Sc0QxcXpVVlNPaDVTeEZOaXgteXYzQzdrZ2dwM0JXUmFhQXRCT3djVU5aM25rbmRsUzJqWFBMbHIwWmFoUmw2cUFDcV9KeDZNcW1MSlkzT2RiLXVKN1Q2ZGlZYm5nMVJNUlhFbjVMMWNxSVZtOUNTbnFfdlBRbTdRY2M2UGpvR0M2RU1BaTV3?oc=5",
-      "source": "Startup Fortune",
-      "date": "Tue, 10 Nov 2026 08:00:00 GMT"
+      "title": "Simon Jack: Can Anthropic's record-breaking IPO stop the AI bubble bursting?",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fZ0pYdHlmLTd2WnZJbmtNYl9RUmQ1ODFGREEzSkdNUXFOQmhnNXg3MmhWR2VzYksxblZqWVJ0SHlKVW1TbXZOWE1UbnNUdmNKMXp1eWFuTFh0QTQ?oc=5",
+      "source": "BBC",
+      "date": "Wed, 18 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "OpenAI Missed Multiple Revenue Targets\u2014Here\u2019s Why It Likely Won\u2019t IPO This Year",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWE9IR0s2SElITnpfbk9pandaNnBKNi0teUVYdndCRURkUFA3dDU0UldyOVhINTJ6VlNEZWtDTU1SclFWWlplOW9QZ0steTJ6NzBHd2xNem5zUEYtR2JCNFFMdVRXcTZGOC1xUHBjenJrOTliYTZhMk9VTzByNk9wajhKdkJPOGZOTjdOVEhFVXdGSVFrWHdpZUprYTdUcjZKR1VrLTczTXJrNmlCSHZGaQ?oc=5",
-      "source": "Morningstar",
-      "date": "Thu, 30 Apr 2026 07:00:00 GMT"
+      "title": "19 charts that explain the state of AI",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BdEYzLWI0UDM3NjRTM1NGSjVsaFFSblZaY2sxRDJHcEJfeXZPUENRYmhVZ0ZiSjBEV2NydmtGcG1ZdmktN1dNRFQ2OHF2UVBLS0l5ZzRNWGpyaEZDYm9DVDdHNlE0aTZOOEx4a2FqYUxMOVlB?oc=5",
+      "source": "Understanding AI | Timothy B. Lee",
+      "date": "Wed, 18 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "Amazon leads Big Tech\u2019s $1 trillion wipeout as AI bubble fears ignite sell-off",
@@ -65,28 +71,16 @@
       "date": "Fri, 06 Feb 2026 08:00:00 GMT"
     },
     {
+      "title": "Big Tech is spending trillions on AI. Investors now want proof it will pay off.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbHV1amRGRlNueW1IOWdlZktXdkVBWmRuN1RsQ19odXlMTHVmTExzYVRQU01PQUFRZWRrb2dUSkVOQlJNcGRqcXFwUFVtZTZiZW1GUVRvUUhVa29KV3JQU2x2S1BRUExtQkFWQWZJY1Rmbkx2UlVoY2d1bmtDRmZfejdwSDJTZkNjbzhfOE9jdGZQUQ?oc=5",
+      "source": "CBS News",
+      "date": "Fri, 26 Jun 2026 07:00:00 GMT"
+    },
+    {
       "title": "Big tech is sacrificing its cashflows to prop up the AI boom",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVlNaOF9TcTNiY0ZhWUljNWV0dnhsUVZjQzlvcGszZ0JlY3AtN29kRjdfQVo5M1E1azI1cGRUZFhrQk1yb0V2b2Vzem5uWW81Ql9UYzRKM0lZR2hsV19fMGxCYjRBMW03Wks1M0xubl8wWkxDVGVEVG45Qmg2X2U1SDVuRGQ2ZTNMVlp2TmtsdTVtU0E3OHozbldIN0VnVEppSEtvRHZkY2V2Zw?oc=5",
       "source": "The Economist",
       "date": "Wed, 13 May 2026 07:00:00 GMT"
-    },
-    {
-      "title": "Big Tech set to spend $650 billion in 2026 as AI investments soar",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcGFYMkRUU20tZXcwTjlzNEdxNXF4MlBBVTQ5a3pKQzhwSHlEQjVkZFhLTGdHOGtzTFVJR3puVF9GN2lfTWZzTzZpc29vSHVsRi1vVmpOZnhNRTJCVzRPX2owU20zRFZaYUY2Rk9lRXZmZGJxMWhrcUF5MlE0MHcwaVNBYXB2M1Vkamx1VUpaOEVHNHpGQTNUSmYzcW05SXQ2Ni0zWllhM0F6aG9ERGpN?oc=5",
-      "source": "Yahoo Finance",
-      "date": "Fri, 06 Feb 2026 08:00:00 GMT"
-    },
-    {
-      "title": "AI bubble watch: Spooked market sparks $1 trillion Friday tech sell-off",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RN3J2cU12YnA1eHlLamt6cUY3U3BlOXdxWlljTV92bW1zUXJvSFR3bFIzTXQ1Qzc2YmlkWlFZb2F1bmFoeFl5SHl3WFFCODAzNWxFZzdsSS1YcWJISXRmLV9UeXdpNlBndEdVYU9n?oc=5",
-      "source": "Mashable",
-      "date": "Sat, 07 Feb 2026 00:15:26 GMT"
-    },
-    {
-      "title": "2 Undervalued Semiconductor Stocks to Watch While the Market Is Skeptical of AI Growth",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdTdkd3lSRVVNUkVSdm1NcTNwWlVRbHcycHp2c2VPdExBU3ZaRzdQZ1k0RGxkU2Zqa25wcjZ1anVQT0xucWc5bmM2SGRuT1ZxTlZoem5hQm9IV3ZOSkZhb1JOaklRbEdIV292THBtcmRSRlZaNXJPYUZVQ1NGNVhQMWM5VHc4R2oxbl9WNGZYVUxIWjdRZE0xTTl2RjVHdGdqT25BUkRoNnJKNTdUTHFqWXhEemFsTUtJcGlBaQ?oc=5",
-      "source": "Morningstar",
-      "date": "Wed, 23 Sep 2026 07:00:00 GMT"
     },
     {
       "title": "Nvidia Stock Won't Be Overvalued by 2028: My Case for Buying NVDA Today",
@@ -95,10 +89,16 @@
       "date": "Wed, 19 Aug 2026 07:00:00 GMT"
     },
     {
-      "title": "Wall Street Says This Artificial Intelligence (AI) Stock Is Overvalued. Here's Why I Disagree",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdXl0RHJyR1NacG8wLUxjMS1hYms5YUgwZU91MS12Z2tsNm55RmV5bGZBN2ZiVlgwVGxmUFN0Z1VXVDV6cWlXOVBHZGtnNHRaTHdtNVdnazdsdkplM2ZwNlpLN00xcjF3ZGY5M1pDNkNiUC1HZnctRnFVQjBRRlh4TjJ5LVU3a203UXNfbVVqZV9kX005N1Q3YlR4SEgxb3E5eDMwX1pUYWk?oc=5",
+      "title": "5 Stocks to Sell in June",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWUJoTVhTN0dnV3h3ZFlmdlZfSnRUVUFWM0s1UXpkQlVVVXR5aE1Eck45cDNNYzlvakpwMDNweUxPOFF1NnB4WFl1VmJrdnZ0MFdYRkZYN1hnS2dUcnNtLURaUVFtMF9JaDdJX1hReUJLT3NmbEh5SnhkZkRyaW1HN1RR?oc=5",
+      "source": "Morningstar",
+      "date": "Mon, 01 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Michael Burry Is Short NVDA, AMAT, SOXX \u2014 Sees Big Korea Chip Spending As \u2018Beginning Of The End\u2019",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRlhGM2IzWlMteWQzZnZWUUVvYktYbWVRTUhYYXRzZm04SnNZNWNURlFOVXJnZ01yT09OVGZJQWUwdVJsOHZVS0ljM2FYRzR2QkZtYUFtOUQwSjQwV0lYWG55d3VuUG1pSlpLT3g0Ui1WLVRYMEVRTkI1MldNYnVmci1yQnAyUlh1eFF6U0RIRHozdk0tbHdITWFB?oc=5",
       "source": "Yahoo Finance",
-      "date": "Tue, 14 Jul 2026 07:00:00 GMT"
+      "date": "Tue, 30 Jun 2026 07:00:00 GMT"
     },
     {
       "title": "Are AI and Semiconductor Stocks a Once-in-a-Generation Opportunity or an Overvalued Bubble?",
@@ -365,7 +365,7 @@
     {
       "m": 47,
       "date": "2026-12",
-      "v": 8.05
+      "v": 7.62
     }
   ]
 }
