@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-08T02:41:16.504107+00:00",
+  "updated": "2026-12-08T23:50:53.041024+00:00",
   "market": {
     "NVDA": {
       "name": "Nvidia",
-      "price": 130.87,
-      "pe": 14.1,
-      "change_pct": -5.72,
-      "ytd_pct": -30.4
+      "price": 129.86,
+      "pe": 13.9,
+      "change_pct": -0.77,
+      "ytd_pct": -31.0
     },
     "SOXX": {
       "name": "Semiconductor ETF",
-      "price": 131.86,
-      "pe": 22.8,
-      "change_pct": -4.17,
-      "ytd_pct": 26.3
+      "price": 130.95,
+      "pe": 22.6,
+      "change_pct": -0.69,
+      "ytd_pct": 25.5
     },
     "ORCL": {
       "name": "Oracle",
-      "price": 94.8,
-      "pe": 14.9,
-      "change_pct": -2.79,
-      "ytd_pct": -50.9
+      "price": 97.18,
+      "pe": 15.2,
+      "change_pct": 2.51,
+      "ytd_pct": -49.7
     },
     "CRWV": {
       "name": "CoreWeave",
-      "price": 45.23,
+      "price": 44.87,
       "pe": 0.0,
-      "change_pct": -5.65,
-      "ytd_pct": -43.0
+      "change_pct": -0.8,
+      "ytd_pct": -43.4
     }
   },
   "macro": {
@@ -35,28 +35,28 @@
   },
   "news": [
     {
-      "title": "Is OpenAI's Pain Anthropic's Gain?",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZjJYOVRhT2hRVGhNMW51eVVfT3puR1o1aGtqTF9wS1FOc2xTQ3BWSmh5ZmlET3BVMnhkbjZxMHJJbENhU2Zsa0pmM2FqaXQwNXlvWWFuMjYwcnhZUkZVSDNTZ19RUWVyM1h2Y0lhVGV4TjNRbFhfdEdHSXBLTzNRLWd6SE1RLWhmQVpMMllGeU1oM3locHZz?oc=5",
-      "source": "Yahoo Finance",
-      "date": "Sat, 05 Dec 2026 16:50:01 GMT"
-    },
-    {
-      "title": "Oracle, Broadcom and Microsoft Fell After OpenAI\u2019s Reported Revenue Miss. How Safe Are Their Dividends?",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVVIOGhWalpjT01nd1ZveHFUMmMweG15cWotbjBEbWlOMGZ0eUNwLXJYLS1xOEN0Rl9Vb3ZlM05QZWgwUEVER0E1aWxCS09xbE5BWHgxdi15MkozSlhQVXdBR0kycktkTGxCdFJ6ejhSMUJOT180QmRNODY2czFiaC1teVJlaFc3ekNJaEFIc19oaGE3WjNtRWQ3MEQwTjN1ZHVRRXRYdkIxby1URGN1OFM3T0gtSnl0UEZmRnJMYlFMR00?oc=5",
-      "source": "TIKR.com",
-      "date": "Sat, 05 Dec 2026 19:58:23 GMT"
-    },
-    {
-      "title": "OpenAI Wants Workers Focused on Revenue Growth Ahead of IPO",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa21CWmVScDdRbXB1OUl4clg0VklIelQzZ2p4d2pZZHdDWlN6VnBkNXlyMUs4d0VieVdYWUh3MmhsdGMyM3BnSUxOa2tZY0hOd3o2SGp6RzJkamRHa3ptSkhqY2pkR0tlTmY5c3ViVjVRdDV6WVRMVU5PTzVBZExLOFdFM29Fd3J3SDFHMk5vRVlzY0JZc3hpTjYtVGVIVlhMV0hhVG5hOWctUzBiVTNiV3hDeU9GeTVUYVE?oc=5",
-      "source": "PYMNTS.com",
-      "date": "Sun, 06 Dec 2026 22:32:17 GMT"
-    },
-    {
       "title": "OpenAI Missed Big on Revenue. Investors Just Got Another Reason to Buy Anthropic Stock.",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVWdqRHdraGxneTZMZ2l3Zk9fU1Q1bGZYQzJXZmR6U2NnTjRsWTRRaXhlRWVIcUtOQThpdUZCQ3hISHFyaHBKVmM0bmg5TEpaVXFHempJVXNlZVlPQXJzZmZXNGpIdGx4YlB3X1d2bHZVVTNYMGlJNVlTcWtSdVF2aENnRmlMUGxXMmRkaXdRNWc4NU9TUGdWcjJ2MzJPYm8xRHppNjA0Zy1Ja0ZHTG5WRk05ZnVlWUZERVNuYUw4VUFOX3M1T2dkLQ?oc=5",
-      "source": "Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbEIxTnBtdFdlR0ttZ3lLVm5mVGFfbnZvQlNLT1FEd0VVS1I2c19vU01pYzJYOUhMeWNzVXBvTFpHY2FZYVREXzBrYkNMbWJlRUdIQ3gxbXhndGxZa09lbnZ6OTJyelUyVjA5UnZtQ24tN3U4ZmtteVQ5OWE3V2dRRzhmSzMtYzd0Z08wLVgtR25fVGI3RkNWcVRRWFpEVFhJ?oc=5",
+      "source": "Yahoo Finance",
       "date": "Sun, 06 Dec 2026 20:30:02 GMT"
+    },
+    {
+      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FNTl0azRJWkpTSEtaN2RBVzhDRHpmcDdoRkNBb0NKcFc2TTZBTGFIOUlDVkYxdDNSdmo1cHozVDlPU0ktLU5tc3luYklTWFNSOVZGWDdEUkU0Ty1mVnd5eVVua0dhZS0tNW9kYlUxONIBdEFVX3lxTE9aUzhwMjhEM2xnbUhpdGV1UFVzN2g4enNvSWRnVkl1bTZDTndyNGFYcW5VS01MUktJdUlIYzNhUGd6Qjk3OC1pUFlneHczQWthVXd2d1Bic1gtOVVFR1RfZEVoUnJQRjZhMXBxSDFzS1JXS3I5?oc=5",
+      "source": "CNBC",
+      "date": "Fri, 04 Dec 2026 09:13:38 GMT"
+    },
+    {
+      "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
+      "source": "WSJ",
+      "date": "Fri, 04 Dec 2026 01:58:00 GMT"
+    },
+    {
+      "title": "OpenAI Tells Staff to Target Revenue as \u2018North Star\u2019 Before IPO",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUllnRDZJa0JCcGZhYXBkbDlraXJDRWVFYjFobmNwcnNMRlhIQW5VNlhsTVo1dk8xMUozemJyYWstVmRrUnB5dElSNHpPWHhVZDJ3VEFjQ05pa0UyRmtERzlvOUdFVmdEcWNXbzluWXo2VzFzRUdTbGFaYWpCcThnQmpGZjJ6WEkySlZnVjBuaUEwZDQ5UUQ3SDM5cmlNMG03YXFBM1FXbC0zQlV0d1dwX2pR?oc=5",
+      "source": "Bloomberg.com",
+      "date": "Fri, 04 Dec 2026 19:08:43 GMT"
     },
     {
       "title": "19 charts that explain the state of AI",
@@ -110,7 +110,7 @@
       "title": "OpenAI Revenue Hasn't Grown in 2 Months: Why US Chip Stocks Are Falling Again",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ieC1jNmY1aDhvTFh0UDEwSkdmTTRtR2pJekFnX0xqR29KS01rQkZmOEw1V0lBd2F3ZWlJVHZaYy11ZTZXV09BNEZGUFdNM3NReWRJY2did0p4VGxKZTdmaW5ILUJOdXVLOURoQUpUUQ?oc=5",
       "source": "BeInCrypto",
-      "date": "Mon, 07 Dec 2026 11:59:58 GMT"
+      "date": "Tue, 08 Dec 2026 16:00:00 GMT"
     },
     {
       "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
@@ -125,16 +125,7 @@
       "date": "Fri, 04 Dec 2026 12:55:00 GMT"
     }
   ],
-  "alerts": [
-    {
-      "level": "yellow",
-      "msg": "ORCL down -2.8% \u2014 watch for OpenAI news"
-    },
-    {
-      "level": "yellow",
-      "msg": "CRWV down -5.7% \u2014 CoreWeave under pressure"
-    }
-  ],
+  "alerts": [],
   "bubble_history": [
     {
       "m": 0,
@@ -374,7 +365,7 @@
     {
       "m": 47,
       "date": "2026-12",
-      "v": 6.73
+      "v": 6.68
     }
   ]
 }
