@@ -1,51 +1,39 @@
 {
-  "updated": "2026-12-08T23:50:53.041024+00:00",
+  "updated": "2026-12-10T03:48:20.986673+00:00",
   "market": {
     "NVDA": {
       "name": "Nvidia",
-      "price": 129.86,
-      "pe": 13.9,
-      "change_pct": -0.77,
-      "ytd_pct": -31.0
+      "price": 132.82,
+      "pe": 14.1,
+      "change_pct": 2.28,
+      "ytd_pct": -29.4
     },
     "SOXX": {
       "name": "Semiconductor ETF",
-      "price": 130.95,
-      "pe": 22.6,
-      "change_pct": -0.69,
-      "ytd_pct": 25.5
+      "price": 135.55,
+      "pe": 23.4,
+      "change_pct": 3.51,
+      "ytd_pct": 29.9
     },
     "ORCL": {
       "name": "Oracle",
-      "price": 97.18,
-      "pe": 15.2,
-      "change_pct": 2.51,
-      "ytd_pct": -49.7
+      "price": 99.35,
+      "pe": 14.9,
+      "change_pct": 2.23,
+      "ytd_pct": -48.6
     },
     "CRWV": {
       "name": "CoreWeave",
-      "price": 44.87,
+      "price": 46.94,
       "pe": 0.0,
-      "change_pct": -0.8,
-      "ytd_pct": -43.4
+      "change_pct": 4.61,
+      "ytd_pct": -40.8
     }
   },
   "macro": {
-    "treasury_10y": 5.0
+    "treasury_10y": 4.94
   },
   "news": [
-    {
-      "title": "OpenAI Missed Big on Revenue. Investors Just Got Another Reason to Buy Anthropic Stock.",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbEIxTnBtdFdlR0ttZ3lLVm5mVGFfbnZvQlNLT1FEd0VVS1I2c19vU01pYzJYOUhMeWNzVXBvTFpHY2FZYVREXzBrYkNMbWJlRUdIQ3gxbXhndGxZa09lbnZ6OTJyelUyVjA5UnZtQ24tN3U4ZmtteVQ5OWE3V2dRRzhmSzMtYzd0Z08wLVgtR25fVGI3RkNWcVRRWFpEVFhJ?oc=5",
-      "source": "Yahoo Finance",
-      "date": "Sun, 06 Dec 2026 20:30:02 GMT"
-    },
-    {
-      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FNTl0azRJWkpTSEtaN2RBVzhDRHpmcDdoRkNBb0NKcFc2TTZBTGFIOUlDVkYxdDNSdmo1cHozVDlPU0ktLU5tc3luYklTWFNSOVZGWDdEUkU0Ty1mVnd5eVVua0dhZS0tNW9kYlUxONIBdEFVX3lxTE9aUzhwMjhEM2xnbUhpdGV1UFVzN2g4enNvSWRnVkl1bTZDTndyNGFYcW5VS01MUktJdUlIYzNhUGd6Qjk3OC1pUFlneHczQWthVXd2d1Bic1gtOVVFR1RfZEVoUnJQRjZhMXBxSDFzS1JXS3I5?oc=5",
-      "source": "CNBC",
-      "date": "Fri, 04 Dec 2026 09:13:38 GMT"
-    },
     {
       "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
@@ -53,10 +41,22 @@
       "date": "Fri, 04 Dec 2026 01:58:00 GMT"
     },
     {
-      "title": "OpenAI Tells Staff to Target Revenue as \u2018North Star\u2019 Before IPO",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUllnRDZJa0JCcGZhYXBkbDlraXJDRWVFYjFobmNwcnNMRlhIQW5VNlhsTVo1dk8xMUozemJyYWstVmRrUnB5dElSNHpPWHhVZDJ3VEFjQ05pa0UyRmtERzlvOUdFVmdEcWNXbzluWXo2VzFzRUdTbGFaYWpCcThnQmpGZjJ6WEkySlZnVjBuaUEwZDQ5UUQ3SDM5cmlNMG03YXFBM1FXbC0zQlV0d1dwX2pR?oc=5",
-      "source": "Bloomberg.com",
-      "date": "Fri, 04 Dec 2026 19:08:43 GMT"
+      "title": "OpenAI CFO Sarah Friar Reportedly Counters Revenue Slowdown Narrative",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU0lBNmxNQjdEekMwZmVZQTVnQVBaZWd6YzFISXBJRmt2QkhLVC10cy01eUdIeE9FamdVRmczaEZoTmpfUlZNUnJRcm10SUpFd1kzLURvRUFhWnZRSXVsUjVTUGRyeW1UWVZDR3dydTFOZlVNaEpjNlpfTDNfVkQzX0lvbWc5cUdmNlZ2amFWRmhZazdwOTdtRDY2M3h1Zw?oc=5",
+      "source": "Yahoo Finance",
+      "date": "Tue, 08 Dec 2026 04:09:00 GMT"
+    },
+    {
+      "title": "Brockman: OpenAI IPO in 2027 Most Likely, ANT at $83",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTEc0QUFUUnc1SnJzNjF3bk1DN1RvVnRDbHYxcmFfTDFzQ0t1ZXlORkpMdTRJYWZJakJmVjhKdFFaQW54cU41b3oyY1ZOcXZLTERxVzVRaUNlM3cyaWpXOG9OaVJudHhtWWJlQWpXUjdkVVpNcjgzT3I1Yi1tSkpjUV9GQ3JaYjRp?oc=5",
+      "source": "shattered.io",
+      "date": "Wed, 09 Dec 2026 02:35:10 GMT"
+    },
+    {
+      "title": "AI stocks fall on report that OpenAI missed internal revenue targets (ANT:NASDAQ)",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdXVMODU4NE9pRlB6aUlMZV9pdVZPTXZQc1JOZlh1X19CNGp0NFEzTTNvZEdNNHRuaVNhTnFvZlVXcmVHOHZSblBiN2JqWTRtNzM2dFpIZXRIU1ZJM1FPeDJaMTVoVjByM1poaVk1c1F0bkJENVk3RVBoZmNQNlV1QmtISFZCUkxVWHJ0eWxOMmNDU2p2a2NxWktDZFFZN3d0b2hJWHpZOURaQQ?oc=5",
+      "source": "Seeking Alpha",
+      "date": "Fri, 04 Dec 2026 10:58:12 GMT"
     },
     {
       "title": "19 charts that explain the state of AI",
@@ -107,12 +107,6 @@
       "date": "Thu, 09 Jul 2026 07:00:00 GMT"
     },
     {
-      "title": "OpenAI Revenue Hasn't Grown in 2 Months: Why US Chip Stocks Are Falling Again",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ieC1jNmY1aDhvTFh0UDEwSkdmTTRtR2pJekFnX0xqR29KS01rQkZmOEw1V0lBd2F3ZWlJVHZaYy11ZTZXV09BNEZGUFdNM3NReWRJY2did0p4VGxKZTdmaW5ILUJOdXVLOURoQUpUUQ?oc=5",
-      "source": "BeInCrypto",
-      "date": "Tue, 08 Dec 2026 16:00:00 GMT"
-    },
-    {
       "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTzlvNG1YZ21mTkJGdHdtUnBHRTVkZzJpRndQemdaVVUxQmF4cjNkcWN5Vnp1Y3N2MGNEcDRWSUREOS1qR1Rjb0VmLTJ1UHc5b3FqOERnb2tQYUJMLXk4Z1VoTmFJdFNybkNOUjdpdDE4SHFKeGtGYl8yZm4xcGdmSUxpM1prUmdWQ3F2UUVfVk9wdw?oc=5",
       "source": "Yahoo Finance",
@@ -123,6 +117,12 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsanhRaWNpUXM5N3c2a0lFYkQ4UGxGUVVfZ2ZDaGRkSWJidVloQm95QklvdlNqRlJfTkZYQXBSRVdYalZ0by1zaW54bDJaY01TZmlZTmNPLWlkNjJmeUpxT0xDTHJoNU85Z1BLMEQwU2xCQVM5aEE?oc=5",
       "source": "BigGo Finance",
       "date": "Fri, 04 Dec 2026 12:55:00 GMT"
+    },
+    {
+      "title": "OpenAI's AI Spending: Which Companies Have the Greatest Financial Exposure?",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWmtWbUk0YjlpMjVtQlJMZW9VOGZiSnJxcnBJdVZHMElmdzhNQXV3YlB5NldlQ1lPUEhUOXh4R1dFb3l3V19HSmYydHZiMTlYcGEyYkpmLU5GdC1VRkZENkR2R1VWMnYtdzFpMGludlJ3WWItazJ4N3FMYUN2VnpNd0IyY1BiQ2JIMlNZR0U0VU52TTBsdHdrWlVXUUFHOHBNbHNYRA?oc=5",
+      "source": "Coinpaper",
+      "date": "Sun, 06 Dec 2026 17:36:30 GMT"
     }
   ],
   "alerts": [],
@@ -365,7 +365,7 @@
     {
       "m": 47,
       "date": "2026-12",
-      "v": 6.68
+      "v": 6.83
     }
   ]
 }
