@@ -1,39 +1,45 @@
 {
-  "updated": "2026-12-16T21:26:56.576608+00:00",
+  "updated": "2026-12-17T18:07:42.983059+00:00",
   "market": {
     "NVDA": {
       "name": "Nvidia",
-      "price": 123.28,
-      "pe": 13.7,
-      "change_pct": 3.41,
-      "ytd_pct": -34.5
+      "price": 136.74,
+      "pe": 14.7,
+      "change_pct": 10.92,
+      "ytd_pct": -27.3
     },
     "SOXX": {
       "name": "Semiconductor ETF",
-      "price": 136.84,
-      "pe": 23.6,
-      "change_pct": 6.57,
-      "ytd_pct": 31.3
+      "price": 147.03,
+      "pe": 25.4,
+      "change_pct": 7.45,
+      "ytd_pct": 41.1
     },
     "ORCL": {
       "name": "Oracle",
-      "price": 112.42,
-      "pe": 17.5,
-      "change_pct": 3.79,
-      "ytd_pct": -41.8
+      "price": 120.39,
+      "pe": 20.5,
+      "change_pct": 7.08,
+      "ytd_pct": -37.7
     },
     "CRWV": {
       "name": "CoreWeave",
-      "price": 47.16,
+      "price": 51.06,
       "pe": 0.0,
-      "change_pct": 14.35,
-      "ytd_pct": -40.5
+      "change_pct": 8.27,
+      "ytd_pct": -35.6
     }
   },
   "macro": {
-    "treasury_10y": 4.89
+    "treasury_10y": 4.98
   },
   "news": [
+    {
+      "title": "OpenAI Could Make Its IPO Filing Public as Soon as February",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeUJvMjdBTGM1WjlfQ3Y0OTVBSXlERnEyN3JEUDU2Ym8xR2c0SWtQTjcxdWlabnZvVHAyWU5HR3R3cEt2SURfWk1pN3ZGQW9nMTVyZVRSLWoydHZMTXVVNTIyM3NyRUdMY1BMUTY2UGlqbGZXeWJfZDhWY0UtWFdRM1hHVU1YXzF5RFFycmdOQUVCdG5YZ2dYR0ZzWWdINjFmVDVBaVlR?oc=5",
+      "source": "24/7 Wall St.",
+      "date": "Thu, 17 Dec 2026 12:32:00 GMT"
+    },
     {
       "title": "OpenAI\u2019s Fourth-Quarter Revenue Is a Disaster",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM3FVN3RkYjNrX0V0ajZEZkxqNnBEQWtKOVpHV2VvTVYzNXZoN2hqcUZ3U3lFREVDVUNCb21CTEkwNmRPQkxPV3ZvQXJwV0xWbmxfUUFwQUl5dm9SRloxVlU2Sk1OVkkyNkZpZ205dlBXSDltNUlLdk1OUzBKQXUzQ1U0ZGE3Tmw4R3c4?oc=5",
@@ -47,22 +53,10 @@
       "date": "Fri, 04 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "Brockman: OpenAI IPO in 2027 Most Likely, ANT at $83",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTEc0QUFUUnc1SnJzNjF3bk1DN1RvVnRDbHYxcmFfTDFzQ0t1ZXlORkpMdTRJYWZJakJmVjhKdFFaQW54cU41b3oyY1ZOcXZLTERxVzVRaUNlM3cyaWpXOG9OaVJudHhtWWJlQWpXUjdkVVpNcjgzT3I1Yi1tSkpjUV9GQ3JaYjRp?oc=5",
-      "source": "shattered.io",
-      "date": "Wed, 09 Dec 2026 02:35:10 GMT"
-    },
-    {
-      "title": "DW News. . Protesters gathered outside the Nasdaq stock exchange and Anthropic's headquarters as the AI company made its Wall Street debut. Anthropic raised more than $81 billion in a record-breaking offering that valued the company at $1.5 trillion. #dwnews",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM1ExVnoydEZDMHlBLS1HYURfaEJZNlJWX3pRd19weXhGTzNOd2JHakNuOU1aZFhsVklOZ09FaEVZREt3dlRBTFp5bkFSb0RzdElhZHpzN0Q5SEVyRG5hTlVxcTRFNkZBam94cW9jbjVJUjAzblNBYjN3WGNQSWE0Y20wZ0pmUzNkTERFSjM2Q1NEQlVXWDVnM2t3dkU?oc=5",
-      "source": "Facebook",
-      "date": "Fri, 20 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "19 charts that explain the state of AI",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BdEYzLWI0UDM3NjRTM1NGSjVsaFFSblZaY2sxRDJHcEJfeXZPUENRYmhVZ0ZiSjBEV2NydmtGcG1ZdmktN1dNRFQ2OHF2UVBLS0l5ZzRNWGpyaEZDYm9DVDdHNlE0aTZOOEx4a2FqYUxMOVlB?oc=5",
-      "source": "Understanding AI | Timothy B. Lee",
-      "date": "Wed, 18 Nov 2026 08:00:00 GMT"
+      "title": "OpenAI Missed Its November Revenue Targets: What That Means for Its IPO",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIcGszdkpGbHZSRzRyWWdKMzZaX01zbEgtVHU4djlYZjJOOGFIUUtzcFNkOEF2dmY4cWkybTlhckVPRU1fWXd2bjhUZzZWZjFWR29HZFBKdTVZZ0V0RHNQSQ?oc=5",
+      "source": "Memeburn",
+      "date": "Sat, 12 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "AI Bubble Burst: Confirmed By Alphabet, Caterpillar, ServiceNow, And Amazon",
@@ -71,10 +65,16 @@
       "date": "Fri, 30 Oct 2026 07:00:00 GMT"
     },
     {
-      "title": "Meta, Microsoft and Amazon Test Limits of Investor Appetite for AI Spending",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWTFhVHBlRWRaU2pnYXVGc1FlelRtM3NQVjBzdFFrZVZmdWxFOEpwUnpmUzhhbnJZUWJEaDZKcUllekxRaFZqRXU4NUFQS1ZwNU5XOW5LeHhOa3hTb2hCcGxRM3l5X0ZzUVR5dzVHbXcydW5HNW1GSjZwU1lZekttT2hQb3pSeUZhNzdKbmR1cWlwT3R6VEhZbXpZVFlaUQ?oc=5",
+      "title": "Dan Ives Sees Cash Flow Rebound In MSFT, META, GOOGL, AMZN: Says AI Bubble Fears Thrown Out The Window",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVFlia2lnbVJ2YXJLWjVvVTZyVklqZ3liTjlBUXBvNFRuZHNkTmtWZGIxM0VYRVotUVlaSV9mdDV1aUh6RHJXUzJ0eWR1VFY3RThLUC01ajdWSHBaVWZYY1FmaE1ock8yOWFLbWRtQWtvSzlUMDF1eUVoa2dlUVlxd2hScGhma1dwNEd2bk9Zbmg?oc=5",
       "source": "Yahoo Finance",
-      "date": "Sun, 26 Jul 2026 07:00:00 GMT"
+      "date": "Thu, 05 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "19 charts that explain the state of AI - by Kai Williams",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BdEYzLWI0UDM3NjRTM1NGSjVsaFFSblZaY2sxRDJHcEJfeXZPUENRYmhVZ0ZiSjBEV2NydmtGcG1ZdmktN1dNRFQ2OHF2UVBLS0l5ZzRNWGpyaEZDYm9DVDdHNlE0aTZOOEx4a2FqYUxMOVlB?oc=5",
+      "source": "Understanding AI | Timothy B. Lee",
+      "date": "Wed, 18 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "AI hyperscalers are expected to finish the year spending a whopping $828 billion on capex",
@@ -95,16 +95,16 @@
       "date": "Wed, 18 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "'Behold the bull-trap': Michael Burry says he's ramped up bearish tech bets",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZVdqVk9BVmd5OWJSNVZPR3BkaXZHRVpSc3NoaVNGb0JVVGMzSUpmLThVOVRLbnNuQ0RieE5GblBoU1FLcV9EQjZHa1lOMWZTOXNEUlhQM2RyR2RjYXQ2eXVyRVNYSlVHQXE0VkRxYWd0MThPdWpvanZ2ZkFubThXMWJ3aGdZaXNEdzNYOFo0TndTZw?oc=5",
-      "source": "Business Insider",
-      "date": "Fri, 13 Nov 2026 08:00:00 GMT"
-    },
-    {
       "title": "As Tech Stocks Churn, Nvidia and Other Semiconductor Plays Look Cheap",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTzUwMEN0TlJMRGwwT2lJR01KTTI1T1Y1a2p3TjlTVWJwLUVBaExkWk1weEVDTE5lQW5lOVVzVjhKUEhENTNXV3dUcWdta3J5STgybjZVb1NBckVxZUlBRzZoTkVweWpWenNUdUYyN1J1YWRZUEVpYzRlNjRTbHZUbUxVSEdDNjNKaDdxY2FOQzN3TzlzUHFXYUdjc2Z3eFNnRlhlY0dIbk5kUQ?oc=5",
       "source": "Morningstar",
       "date": "Mon, 16 Feb 2026 08:00:00 GMT"
+    },
+    {
+      "title": "'Behold the bull-trap': Michael Burry says he's ramped up bearish tech bets",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZVdqVk9BVmd5OWJSNVZPR3BkaXZHRVpSc3NoaVNGb0JVVGMzSUpmLThVOVRLbnNuQ0RieE5GblBoU1FLcV9EQjZHa1lOMWZTOXNEUlhQM2RyR2RjYXQ2eXVyRVNYSlVHQXE0VkRxYWd0MThPdWpvanZ2ZkFubThXMWJ3aGdZaXNEdzNYOFo0TndTZw?oc=5",
+      "source": "Business Insider",
+      "date": "Fri, 13 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "Nvidia, Oracle, CoreWeave and other AI stocks sink on OpenAI revenue report",
@@ -119,13 +119,18 @@
       "date": "Thu, 03 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "Oracle, CoreWeave lead AI selloff on OpenAI growth concerns",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZzhBYkt1cUNmMmJzRWZxWGRTb3hNMm02LXN2Z2ZfMUN4dmNyTmV0ODNPRWRkVXlrM0pGNFBpZ3R4X3QzdVV5YW5vaWszSTl3R2IxaEtXaHBib09qMTNjUktjMEVzVjlrMkRVTGpjQldyQVVqekFuWWpQWGZfbVhjQlNtRkNvdFlpbWhhOWtfZTdZVUd6cWMtYnA5ZC0xNHc0eUNfLTlBYUxoUkt2OUpxY2V2NWF4SlNkN2xEN1dkOEpQRDdfM0RJ?oc=5",
-      "source": "Reuters",
-      "date": "Tue, 28 Apr 2026 07:00:00 GMT"
+      "title": "OpenAI Revenue Hasn't Grown in 2 Months: Why US Chip Stocks Are Falling Again",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ieC1jNmY1aDhvTFh0UDEwSkdmTTRtR2pJekFnX0xqR29KS01rQkZmOEw1V0lBd2F3ZWlJVHZaYy11ZTZXV09BNEZGUFdNM3NReWRJY2did0p4VGxKZTdmaW5ILUJOdXVLOURoQUpUUQ?oc=5",
+      "source": "BeInCrypto",
+      "date": "Fri, 04 Dec 2026 08:00:00 GMT"
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "level": "yellow",
+      "msg": "NVDA surged 10.9% \u2014 bubble extending signal"
+    }
+  ],
   "bubble_history": [
     {
       "m": 0,
@@ -365,7 +370,7 @@
     {
       "m": 47,
       "date": "2026-12",
-      "v": 6.34
+      "v": 7.03
     }
   ]
 }
