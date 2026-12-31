@@ -1,62 +1,62 @@
 {
-  "updated": "2026-12-30T23:33:57.900936+00:00",
+  "updated": "2026-12-31T20:17:57.319292+00:00",
   "market": {
     "NVDA": {
       "name": "Nvidia",
-      "price": 136.67,
-      "pe": 14.7,
-      "change_pct": -2.46,
-      "ytd_pct": -27.3
+      "price": 134.99,
+      "pe": 14.5,
+      "change_pct": -1.24,
+      "ytd_pct": -28.2
     },
     "SOXX": {
       "name": "Semiconductor ETF",
-      "price": 137.82,
-      "pe": 23.8,
-      "change_pct": -1.54,
-      "ytd_pct": 32.2
+      "price": 135.62,
+      "pe": 23.4,
+      "change_pct": -1.6,
+      "ytd_pct": 30.1
     },
     "ORCL": {
       "name": "Oracle",
-      "price": 113.42,
-      "pe": 19.4,
-      "change_pct": -1.6,
-      "ytd_pct": -41.3
+      "price": 110.72,
+      "pe": 18.9,
+      "change_pct": -2.38,
+      "ytd_pct": -42.7
     },
     "CRWV": {
       "name": "CoreWeave",
-      "price": 53.82,
+      "price": 51.99,
       "pe": 0.0,
-      "change_pct": -4.68,
-      "ytd_pct": -32.1
+      "change_pct": -3.4,
+      "ytd_pct": -34.5
     }
   },
   "macro": {
-    "treasury_10y": 5.06
+    "treasury_10y": 5.2
   },
   "news": [
     {
-      "title": "OpenAI\u2019s rocky road to IPO",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQazk2SDZhRG8wclJHRlFPbzRNc1ZKaVBkdHRLaFVTMXFjdUlXZHBjSlVOUG5GN21MdlRKd0Q5VTlvUGczV2x6Zk5HWFZfbGFQSV9IWHRaZFhrUS1YejltM3F3dER6TzVDcnlhNVJWMS1TcU5HOHJSWHdtTFVMVi1QdnhqU0c?oc=5",
-      "source": "Financial Times",
-      "date": "Mon, 28 Dec 2026 05:01:44 GMT"
-    },
-    {
-      "title": "OpenAI misses internal Q4 revenue targets as growth slows ahead of IPO - report",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaGozUk5TaDVNR3Q1ZWxQNXYzS01HSXJ5MWt0X0RvMFU1b3Y0SW1vWUpPRFNCN2QtMWdJdmRSOTU0YTNGZWNuTzd2bFpaWTFseVlQWHp4VmtzNGdLLUdQRjJzbGZSdlBuRlY1cHd1ekZudU5ZcXlaeUJfTk5ta1BSNFJoa3AyeVdGd0RoSklUVm1IelVrQnhIeml2X2pud0JGQVhQUkRCQW1HQm1kMFB3c0R5TXhGNzl6?oc=5",
-      "source": "Seeking Alpha",
-      "date": "Mon, 28 Dec 2026 07:28:45 GMT"
-    },
-    {
-      "title": "Who's Going to Pay OpenAI's Bills?",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWWlCY3Q2NDZyWldHdDkydnZjVDBUSUJwZ3lNdDFaNDhSaG1IYmNuckJpdW5zeGVKeGRET25aOG5LVnNxeXI4eHdrX1BNUFR6SjJyMDJxYUJZRUlXXzZsM3RmN1JoUVZMa3dnUVBaRWZWYTFyNmlRMDJBZE1vTmdfdkxn?oc=5",
+      "title": "OpenAI Burned $13.5 Billion Last Quarter and Missed Its Targets. Here\u2019s What It Means for Anthropic in 2027.",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOTd2elJRVEtqSk00QnlFenZpc1h1T3R3X1o1Z19oRXpJRGN3WEdJUHhiVER6bmROeGhvVmd0RWhES1FUazB3RVlTQ3NaRk1HbF9kSXhNTmltSEtTOFkxTnRzcUZuNWhyWnE2WE5UT0Ytc2dQYlNxTXg4emJfOHJtSGNOOTJoeEtzR3VOWTVYUjJRTE5OVXZ3M05WYzFSTGtCYV80QWhPT3luYmVZcUdLNFk0SEZJZWVSSUxjbVJDWDVmZTdlUlJiTTc5bjZkWndJUU1kd1RsQ3hLRnExUjJF?oc=5",
       "source": "The Motley Fool",
-      "date": "Mon, 28 Dec 2026 15:15:02 GMT"
+      "date": "Wed, 30 Dec 2026 08:30:02 GMT"
     },
     {
-      "title": "Stalled growth and soaring costs reportedly threaten OpenAI\u2019s $1T IPO plan",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQk9CTmdtOUlvUjBuRXJlMm5rZGtIeEFjTTdjNGMwa1dUNERCSTJaVE9rcmNYUzhweXdIaklCbHY4S2ptMTlqNjRsUE1WMnBtT3ZaNHo0YWE4OWNUOWFGSGFGenNrVzV1cHRmTDItNGVWWW1jc1c3dnN4Nnk1a3FidklQUjYxWlpGT053ei1VTW5XbTZDYzg1dS1FanlNeGV0dXlqd1VfVmZQRkQ0Vnc?oc=5",
-      "source": "SiliconANGLE",
-      "date": "Tue, 29 Dec 2026 03:32:00 GMT"
+      "title": "OpenAI 2026: $40 Billion Annual Revenue Achievement & the Loss of Its AI Industry No.1 Leading Position",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04akJrNF9ZeXcxbkU5ZW9hQzFiMHBSLTZNSktzM25ZckozX0x5T2M0R1ZZRy1Tc1dqRWp2Y0FjTXFudjZuYlJ6NDIwb1BXX3JnTkhj?oc=5",
+      "source": "36Kr",
+      "date": "Wed, 30 Dec 2026 14:53:15 GMT"
+    },
+    {
+      "title": "Bye Bye, Miss American AI: Keith Teare on Tech in 2026",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KNXBoN1ZNVG9Qak05LTZ4N0I1N2taaVdObk1zYnNTVk8tNG9BM1FESkdEcjJ2RnNiaFJzUUwxTVZuLUtQTkpMaWttTnVNY2pCOWs0amtTZ2szWjFEM0xxUTRpaTY?oc=5",
+      "source": "Keen On America",
+      "date": "Thu, 24 Dec 2026 16:01:41 GMT"
+    },
+    {
+      "title": "AI stocks fall on report that OpenAI missed internal revenue targets (ANT:NASDAQ)",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdXVMODU4NE9pRlB6aUlMZV9pdVZPTXZQc1JOZlh1X19CNGp0NFEzTTNvZEdNNHRuaVNhTnFvZlVXcmVHOHZSblBiN2JqWTRtNzM2dFpIZXRIU1ZJM1FPeDJaMTVoVjByM1poaVk1c1F0bkJENVk3RVBoZmNQNlV1QmtISFZCUkxVWHJ0eWxOMmNDU2p2a2NxWktDZFFZN3d0b2hJWHpZOURaQQ?oc=5",
+      "source": "Seeking Alpha",
+      "date": "Fri, 04 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "I'm Not Swayed By AI Bubble Burst Doomerism",
@@ -101,10 +101,10 @@
       "date": "Mon, 16 Feb 2026 08:00:00 GMT"
     },
     {
-      "title": "Broadcom is Overvalued at 17.73X P/E: Buy, Sell or Hold the Stock?",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa3Z3bmNWSF9MeXpMc0NCQ2gxeklXOWNMQ0R0S3RCY3N0Ql9oVXRUVTVvclpWMW93OTkyVFZWRnBpSWNNUVlLeV9tdGtNOEJNaUJOMnE3d3pUVFpqWlhmckQ4RWxwemJJSjZBbUw4emNxMG9XdFhZQkVMUHpJWHFycmtGdmtZZ1FpdlNkRXB0UGkteGtUT29wSA?oc=5",
-      "source": "Yahoo Finance",
-      "date": "Fri, 20 Nov 2026 08:00:00 GMT"
+      "title": "Semis Outlook: The Best Days Are Likely Far From Over",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbzZvVk52b2ppQWtVWGtTN0wteEJpNndWZkxMaW90dHVabzlJdkh0MUEzVU8zcUdmU1hDbTlRRmFtX1M2SDl5SUhPTmlsa2NsUVRqTkN1OXdIMmxLeWJNQ19velBHT1NIMFBCNkY0dy02VTFYZ3Fqc1dYUDVNYU9nMk9yV1BYUDhqSTY0MUln?oc=5",
+      "source": "Seeking Alpha",
+      "date": "Sun, 28 Jun 2026 07:00:00 GMT"
     },
     {
       "title": "CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target",
@@ -128,7 +128,11 @@
   "alerts": [
     {
       "level": "yellow",
-      "msg": "CRWV down -4.7% \u2014 CoreWeave under pressure"
+      "msg": "ORCL down -2.4% \u2014 watch for OpenAI news"
+    },
+    {
+      "level": "yellow",
+      "msg": "CRWV down -3.4% \u2014 CoreWeave under pressure"
     }
   ],
   "bubble_history": [
@@ -370,7 +374,7 @@
     {
       "m": 47,
       "date": "2026-12",
-      "v": 7.03
+      "v": 6.94
     }
   ]
 }
