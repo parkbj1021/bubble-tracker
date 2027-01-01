@@ -1,39 +1,45 @@
 {
-  "updated": "2026-12-31T20:17:57.319292+00:00",
+  "updated": "2027-01-01T20:36:32.816957+00:00",
   "market": {
     "NVDA": {
       "name": "Nvidia",
-      "price": 134.99,
+      "price": 134.85,
       "pe": 14.5,
-      "change_pct": -1.24,
-      "ytd_pct": -28.2
+      "change_pct": -1.33,
+      "ytd_pct": 0.0
     },
     "SOXX": {
       "name": "Semiconductor ETF",
-      "price": 135.62,
+      "price": 135.67,
       "pe": 23.4,
-      "change_pct": -1.6,
-      "ytd_pct": 30.1
+      "change_pct": -1.56,
+      "ytd_pct": 0.0
     },
     "ORCL": {
       "name": "Oracle",
-      "price": 110.72,
+      "price": 111.04,
       "pe": 18.9,
-      "change_pct": -2.38,
-      "ytd_pct": -42.7
+      "change_pct": -2.1,
+      "ytd_pct": 0.0
     },
     "CRWV": {
       "name": "CoreWeave",
-      "price": 51.99,
+      "price": 51.57,
       "pe": 0.0,
-      "change_pct": -3.4,
-      "ytd_pct": -34.5
+      "change_pct": -4.18,
+      "ytd_pct": 0.0
     }
   },
   "macro": {
     "treasury_10y": 5.2
   },
   "news": [
+    {
+      "title": "OpenAI misses internal Q4 revenue targets as growth slows ahead of IPO - report",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaGozUk5TaDVNR3Q1ZWxQNXYzS01HSXJ5MWt0X0RvMFU1b3Y0SW1vWUpPRFNCN2QtMWdJdmRSOTU0YTNGZWNuTzd2bFpaWTFseVlQWHp4VmtzNGdLLUdQRjJzbGZSdlBuRlY1cHd1ekZudU5ZcXlaeUJfTk5ta1BSNFJoa3AyeVdGd0RoSklUVm1IelVrQnhIeml2X2pud0JGQVhQUkRCQW1HQm1kMFB3c0R5TXhGNzl6?oc=5",
+      "source": "Seeking Alpha",
+      "date": "Mon, 28 Dec 2026 07:28:45 GMT"
+    },
     {
       "title": "OpenAI Burned $13.5 Billion Last Quarter and Missed Its Targets. Here\u2019s What It Means for Anthropic in 2027.",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOTd2elJRVEtqSk00QnlFenZpc1h1T3R3X1o1Z19oRXpJRGN3WEdJUHhiVER6bmROeGhvVmd0RWhES1FUazB3RVlTQ3NaRk1HbF9kSXhNTmltSEtTOFkxTnRzcUZuNWhyWnE2WE5UT0Ytc2dQYlNxTXg4emJfOHJtSGNOOTJoeEtzR3VOWTVYUjJRTE5OVXZ3M05WYzFSTGtCYV80QWhPT3luYmVZcUdLNFk0SEZJZWVSSUxjbVJDWDVmZTdlUlJiTTc5bjZkWndJUU1kd1RsQ3hLRnExUjJF?oc=5",
@@ -53,34 +59,28 @@
       "date": "Thu, 24 Dec 2026 16:01:41 GMT"
     },
     {
-      "title": "AI stocks fall on report that OpenAI missed internal revenue targets (ANT:NASDAQ)",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdXVMODU4NE9pRlB6aUlMZV9pdVZPTXZQc1JOZlh1X19CNGp0NFEzTTNvZEdNNHRuaVNhTnFvZlVXcmVHOHZSblBiN2JqWTRtNzM2dFpIZXRIU1ZJM1FPeDJaMTVoVjByM1poaVk1c1F0bkJENVk3RVBoZmNQNlV1QmtISFZCUkxVWHJ0eWxOMmNDU2p2a2NxWktDZFFZN3d0b2hJWHpZOURaQQ?oc=5",
-      "source": "Seeking Alpha",
-      "date": "Fri, 04 Dec 2026 08:00:00 GMT"
-    },
-    {
       "title": "I'm Not Swayed By AI Bubble Burst Doomerism",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb3hUeXROblJ0QTlZNVlIeXpHRlB6cElJa2FLR0pUSWVsVjREZ0pEMElGLWxMOFhpV3hWbUcwNUVJZER1TEJQTXhDcEppTG1VX3Jma0lRLTVnRzh2QWtlZU80UFAzYUNpenZrVEIwWHpMckdRM1FPb203V2JjSWpzSFhXOFlnUUFkeTFDb2N3?oc=5",
       "source": "Seeking Alpha",
       "date": "Sun, 01 Nov 2026 07:00:00 GMT"
     },
     {
-      "title": "19 charts that explain the state of AI",
+      "title": "Dan Ives Sees Cash Flow Rebound In MSFT, META, GOOGL, AMZN: Says AI Bubble Fears Thrown Out The Window",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVFlia2lnbVJ2YXJLWjVvVTZyVklqZ3liTjlBUXBvNFRuZHNkTmtWZGIxM0VYRVotUVlaSV9mdDV1aUh6RHJXUzJ0eWR1VFY3RThLUC01ajdWSHBaVWZYY1FmaE1ock8yOWFLbWRtQWtvSzlUMDF1eUVoa2dlUVlxd2hScGhma1dwNEd2bk9Zbmg?oc=5",
+      "source": "Yahoo Finance",
+      "date": "Thu, 05 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "19 charts that explain the state of AI - by Kai Williams",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BdEYzLWI0UDM3NjRTM1NGSjVsaFFSblZaY2sxRDJHcEJfeXZPUENRYmhVZ0ZiSjBEV2NydmtGcG1ZdmktN1dNRFQ2OHF2UVBLS0l5ZzRNWGpyaEZDYm9DVDdHNlE0aTZOOEx4a2FqYUxMOVlB?oc=5",
       "source": "Understanding AI | Timothy B. Lee",
       "date": "Wed, 18 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "Dan Ives Sees Cash Flow Rebound In MSFT, META, GOOGL, AMZN: Says AI Bubble Fears Thrown Out The Window",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU2lRSzRYSGk0Nnk5QnlJYkI5ZjEwUHNvWGVaWVJlMThQNjJOMHdscVNQWnotNjhpdHZkUGp5bFV4ZzhEMVk5b2YyeDZjaHBvTzFYbTJIcVVkRnUwNzdyaDlPbVJTQWNadG41RHdLSmw0dEZRR3lVZ3lVVmZVaERZSDg5MVliR3lMcmptSHFrelFESXY4blNFWVpBa2JrZFNkSnI4R0N5LUpHS1U4WUZhV3dsb1ZodVU4VVIySWJTcE9vSE9qdzNDcW9NTWhQUEhrYk55bjFEdmszT2U4SVNfR1Rhck9PcURKV3IyRnVtVWw?oc=5",
-      "source": "TradingView",
-      "date": "Thu, 05 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "Meta, Microsoft and Amazon Test Limits of Investor Appetite for AI Spending",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWTFhVHBlRWRaU2pnYXVGc1FlelRtM3NQVjBzdFFrZVZmdWxFOEpwUnpmUzhhbnJZUWJEaDZKcUllekxRaFZqRXU4NUFQS1ZwNU5XOW5LeHhOa3hTb2hCcGxRM3l5X0ZzUVR5dzVHbXcydW5HNW1GSjZwU1lZekttT2hQb3pSeUZhNzdKbmR1cWlwT3R6VEhZbXpZVFlaUQ?oc=5",
-      "source": "Yahoo Finance",
-      "date": "Sun, 26 Jul 2026 07:00:00 GMT"
+      "title": "AI hyperscalers are expected to finish the year spending a whopping $828 billion on capex",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX2ZBTXdKeTh1cjFDSXlBaWtBS0pDa0o2UDU0SF9LZnJqQnpENTVmc0wtV1A4Ni16Rnk4a3BzYWVUeVN1RzI0YVZBR3ByQmNRYTRSSTlQZUJTcE1TaUZ0SWtVU2ktZExoU3hKRjdXN1pVTmlIa00wdmxEMXBZR0FPVnRyY2lXWEJybmw2ekwxTkVubnJxQmQtd0JfSlUwMHNab0FN?oc=5",
+      "source": "Business Insider",
+      "date": "Fri, 30 Oct 2026 07:00:00 GMT"
     },
     {
       "title": "Nvidia Stock Won't Be Overvalued by 2028: My Case for Buying NVDA Today",
@@ -95,16 +95,16 @@
       "date": "Thu, 09 Jul 2026 07:00:00 GMT"
     },
     {
-      "title": "As Tech Stocks Churn, Nvidia and Other Semiconductor Plays Look Cheap",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTzUwMEN0TlJMRGwwT2lJR01KTTI1T1Y1a2p3TjlTVWJwLUVBaExkWk1weEVDTE5lQW5lOVVzVjhKUEhENTNXV3dUcWdta3J5STgybjZVb1NBckVxZUlBRzZoTkVweWpWenNUdUYyN1J1YWRZUEVpYzRlNjRTbHZUbUxVSEdDNjNKaDdxY2FOQzN3TzlzUHFXYUdjc2Z3eFNnRlhlY0dIbk5kUQ?oc=5",
+      "title": "5 Stocks to Sell in June",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWUJoTVhTN0dnV3h3ZFlmdlZfSnRUVUFWM0s1UXpkQlVVVXR5aE1Eck45cDNNYzlvakpwMDNweUxPOFF1NnB4WFl1VmJrdnZ0MFdYRkZYN1hnS2dUcnNtLURaUVFtMF9JaDdJX1hReUJLT3NmbEh5SnhkZkRyaW1HN1RR?oc=5",
       "source": "Morningstar",
-      "date": "Mon, 16 Feb 2026 08:00:00 GMT"
+      "date": "Mon, 01 Jun 2026 07:00:00 GMT"
     },
     {
-      "title": "Semis Outlook: The Best Days Are Likely Far From Over",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbzZvVk52b2ppQWtVWGtTN0wteEJpNndWZkxMaW90dHVabzlJdkh0MUEzVU8zcUdmU1hDbTlRRmFtX1M2SDl5SUhPTmlsa2NsUVRqTkN1OXdIMmxLeWJNQ19velBHT1NIMFBCNkY0dy02VTFYZ3Fqc1dYUDVNYU9nMk9yV1BYUDhqSTY0MUln?oc=5",
-      "source": "Seeking Alpha",
-      "date": "Sun, 28 Jun 2026 07:00:00 GMT"
+      "title": "A perfect storm is descending on the AI industry",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92Q0ZQTVdSQS15RTA3RVhncENKdFBLR0x2dXlZczlaZWhXaVBQcmtSQTNuX1AtSTNPSTVtWS10TldpTzVwWThYd3BnX2tvd0VQYm9lSjJzYVBHeUhsdFp0NXdIeEFaYlp5bW0ybUxfUEhpUDZG?oc=5",
+      "source": "Vox",
+      "date": "Wed, 18 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target",
@@ -119,20 +119,20 @@
       "date": "Mon, 28 Dec 2026 14:55:00 GMT"
     },
     {
-      "title": "CoreWeave Stock Falls 5% Premarket, With Nebius and Oracle, as OpenAI Misses Q4 Targets: FT Reports",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XYXdocWNxTlBxMi1sVWQxdzZtSHlzckI2WkZhUGkyNUxodkdHUm5vSDQza1hJN3R3bERHWkZqekJiU2JLdXVuMGY3dzZwcTFDMUpGMzZ3d3RhS0xCU1BJSzRsRElNX3BpUnJIUU93ejBYU2FYaDZtNXZHbWo?oc=5",
-      "source": "FinanceFeeds",
-      "date": "Mon, 28 Dec 2026 10:29:54 GMT"
+      "title": "Nebius and CoreWeave Fall 4% as OpenAI Reportedly Misses Its Internal Fourth-Quarter Target and Burns Billions in Cash",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWDdKT3VlbXAzY20xWGJOMV9nWko3TG5aSFU4MkFERnhyLXBiNkRYTEdqZE9za0pjLXNtbGdpdHZmZV9WdURyaHRZSmVKcEFSaFFPRzRaZVJlZ1QwaF9pT2FNZmV3ck8wUzF4Mm5qWWJUSUx4bHFoWUp3Q3FfYUtNM3N4V0o0cU1vTDBnTnRlRnQ0c25kaG5WQS0weUFBNEc3Zzc3ZXhXemdCUmUxdWk1N0U1bXRWSzN0YUxBMnNxUEo0YjN4WFdELTJLMUVJOEQ4UWZXYTRrWWl5aElGQmNhaWZQTXZFckhQZXVSUzZGMURGQ0U?oc=5",
+      "source": "24/7 Wall St.",
+      "date": "Mon, 28 Dec 2026 14:12:00 GMT"
     }
   ],
   "alerts": [
     {
       "level": "yellow",
-      "msg": "ORCL down -2.4% \u2014 watch for OpenAI news"
+      "msg": "ORCL down -2.1% \u2014 watch for OpenAI news"
     },
     {
       "level": "yellow",
-      "msg": "CRWV down -3.4% \u2014 CoreWeave under pressure"
+      "msg": "CRWV down -4.2% \u2014 CoreWeave under pressure"
     }
   ],
   "bubble_history": [
